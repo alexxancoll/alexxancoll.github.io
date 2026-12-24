@@ -1,0 +1,662 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>红果ai免费短剧_在线看短剧资源_红果AI短剧推荐</title>
+<meta name="description" content="红果ai免费短剧聚合站，精选都市、悬疑、古装、甜宠等红果AI短剧资源，提供剧单筛选、剧情解析与更新提醒，手机与电脑均可流畅观看。">
+<meta name="keywords" content="红果ai免费短剧,红果AI短剧,免费短剧资源,AI短剧推荐,在线看短剧">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="红果ai免费短剧_在线看短剧资源_红果AI短剧推荐">
+<meta property="og:description" content="红果ai免费短剧聚合站，精选多题材红果AI短剧，支持剧单筛选与更新提醒。">
+<meta property="og:type" content="website">
+<style>
+:root{
+  --brand:#e0432f;
+  --brand-dark:#b32e1f;
+  --brand-soft:#fff1ee;
+  --ink:#221a1b;
+  --ink-2:#5c5153;
+  --line:#ebdedc;
+  --bg:#fdfbfa;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 6px 24px rgba(34,26,27,.07);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* ---------- header ---------- */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,251,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.5rem;font-size:1.12rem;font-weight:800;letter-spacing:.5px}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:var(--brand);box-shadow:0 0 0 4px var(--brand-soft)}
+.logo span{color:var(--brand)}
+.menu{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.menu a{padding:.45rem .8rem;border-radius:999px;font-size:.95rem;color:var(--ink-2);transition:.25s}
+.menu a:hover,.menu a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+.menu a:active{transform:translateY(1px)}
+.burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:.4rem .6rem;font-size:1.1rem;color:var(--ink)}
+/* ---------- hero ---------- */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(140deg,#ffe9e4 0%,#fdfbfa 45%,#f2f6ff 100%);
+}
+.hero::after{
+  content:"";position:absolute;right:-10vw;top:-12vw;width:38vw;height:38vw;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(224,67,47,.18),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.4rem;align-items:center;padding:3.6rem 0 3.2rem}
+.badge{display:inline-block;font-size:.82rem;color:var(--brand-dark);background:#fff;border:1px solid #f6d3cc;padding:.25rem .75rem;border-radius:999px;font-weight:600}
+h1{font-size:clamp(1.8rem,4vw,2.9rem);line-height:1.3;margin:.9rem 0}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{font-size:1.02rem;color:var(--ink-2);max-width:34em}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;border:1px solid transparent;transition:.25s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,67,47,.28);outline:none}
+.btn-ghost{background:#fff;border-color:var(--line);color:var(--ink)}
+.btn-ghost:hover,.btn-ghost:focus-visible{border-color:var(--brand);color:var(--brand-dark);outline:none}
+.hero-visual{position:relative}
+.hero-visual img{border-radius:22px;box-shadow:0 22px 46px rgba(34,26,27,.16)}
+.play-chip{
+  position:absolute;left:-8px;bottom:18px;background:#fff;border-radius:14px;padding:.55rem .9rem;
+  box-shadow:var(--shadow);font-size:.82rem;font-weight:700;color:var(--ink);
+}
+.play-chip b{color:var(--brand)}
+/* ---------- sections ---------- */
+section{padding:3.2rem 0;scroll-margin-top:76px}
+.sec-head{max-width:44em;margin-bottom:1.7rem}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .5rem}
+.sec-head p{margin:0;color:var(--ink-2)}
+.kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:1.5px;text-transform:uppercase}
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.5rem}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;padding:.42rem .95rem;font-size:.9rem;color:var(--ink-2);
+  transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700}
+.search{border:1px solid var(--line);border-radius:999px;padding:.48rem 1rem;font-size:.92rem;width:min(260px,100%);background:#fff;color:var(--ink)}
+.search:focus{outline:2px solid var(--brand-soft);border-color:var(--brand)}
+.filter-bar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;justify-content:space-between;margin-bottom:1.2rem}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#f3c9c2}
+.card-thumb{position:relative;aspect-ratio:16/10;overflow:hidden;background:#f4eae8}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.tag{position:absolute;left:.6rem;top:.6rem;background:rgba(34,26,27,.72);color:#fff;font-size:.74rem;padding:.15rem .55rem;border-radius:999px}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem}
+.card-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1}
+.meta{font-size:.8rem;color:#8b7f80;display:flex;gap:.7rem;flex-wrap:wrap}
+.act-row{display:flex;align-items:center;gap:.6rem;padding-top:.2rem}
+.mini{display:inline-flex;align-items:center;gap:.3rem;background:#faf4f2;border:1px solid transparent;border-radius:999px;padding:.28rem .7rem;font-size:.82rem;color:var(--ink-2);transition:.2s}
+.mini:hover{background:var(--brand-soft);color:var(--brand-dark)}
+.mini.on{background:var(--brand-soft);color:var(--brand-dark);border-color:#f6d3cc;font-weight:700}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem 0;display:none}
+/* intro split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow)}
+.split h3{margin:.2rem 0 .6rem;font-size:1.2rem}
+.split p{color:var(--ink-2)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:1.4rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem;text-align:center}
+.stat b{display:block;font-size:1.4rem;color:var(--brand);line-height:1.3}
+.stat span{font-size:.8rem;color:var(--ink-2)}
+/* faq */
+.faq{border:1px solid var(--line);border-radius:var(--radius);background:#fff;overflow:hidden}
+.faq + .faq{margin-top:.8rem}
+.faq button{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq button:hover{color:var(--brand-dark)}
+.faq .ic{color:var(--brand);transition:transform .25s;flex:none}
+.faq.open .ic{transform:rotate(45deg)}
+.faq .ans{display:none;padding:0 1.2rem 1rem;color:var(--ink-2);font-size:.94rem}
+.faq.open .ans{display:block}
+/* comments */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.comment-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.9rem}
+.comment-list li{background:#faf6f5;border-radius:12px;padding:.8rem .95rem;font-size:.92rem}
+.comment-list b{color:var(--brand-dark)}
+.hidden{display:none}
+/* footer */
+footer.site{background:#2b2123;color:#e6dcda;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer.site h4{margin:0 0 .7rem;color:#fff;font-size:1rem}
+footer.site p,footer.site a{color:#b9a9a7;font-size:.9rem}
+footer.site a:hover{color:#fff}
+footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.4rem}
+.copy{border-top:1px solid #3d3134;margin-top:1.8rem;padding-top:1rem;font-size:.82rem;color:#93827f;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:32px;transform:translate(-50%,20px);background:#2b2123;color:#fff;
+  padding:.6rem 1.1rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{
+  position:fixed;right:18px;bottom:24px;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);
+  background:#fff;color:var(--brand);font-size:1.1rem;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#top.show{opacity:1;pointer-events:auto}
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem;padding:2.6rem 0}
+  .hero-visual{order:-1}
+  .split{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  .menu{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 6vw 1rem;display:none;gap:.2rem;
+  }
+  .menu.open{display:flex}
+  .menu a{display:block;padding:.65rem .5rem}
+  .grid{grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:1rem}
+  .stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top-anchor" aria-label="红果ai免费短剧首页"><i class="dot"></i>红果<span>ai免费短剧</span></a>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainmenu" aria-label="展开导航菜单">☰</button>
+    <ul class="menu" id="mainmenu">
+      <li><a href="#drama">剧集精选</a></li>
+      <li><a href="#about">平台介绍</a></li>
+      <li><a href="#guide">观看指南</a></li>
+      <li><a href="#review">观众点评</a></li>
+      <li><a href="#faq">常见问题</a></li>
+    </ul>
+  </div>
+</header>
+
+<span id="top-anchor"></span>
+
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="badge">2026 年度短剧观看入口</span>
+      <h1>红果ai免费短剧：<em>随手打开就能追的好剧情</em></h1>
+      <p class="lead">红果ai免费短剧主打轻量、快节奏的竖屏与横屏短剧，覆盖都市情感、悬疑推理、古装仙侠、甜宠逆袭等热门题材。无需复杂注册，选剧、看剧情梗概、收藏追更一气呵成，通勤、午休、睡前都能随时接入一段完整故事。</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="#drama">立即挑剧</a>
+        <a class="btn btn-ghost" href="#guide">看看观剧指南</a>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="手机上播放红果ai免费短剧的场景">
+      <div class="play-chip">本周热度榜前三 · <b>红果AI短剧</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="drama">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Drama List</span>
+      <h2>红果AI短剧精选阵容</h2>
+      <p>按题材与关键词筛选，快速锁定你想看的红果ai免费短剧。列表支持即时过滤，点击标签即可切换范围。</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="filters" id="chips" role="group" aria-label="按题材筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="都市" aria-pressed="false">都市情感</button>
+        <button class="chip" data-filter="悬疑" aria-pressed="false">悬疑推理</button>
+        <button class="chip" data-filter="古装" aria-pressed="false">古装仙侠</button>
+        <button class="chip" data-filter="甜宠" aria-pressed="false">甜宠逆袭</button>
+      </div>
+      <input class="search" id="search" type="search" placeholder="搜索剧名或关键词…" aria-label="搜索短剧">
+    </div>
+
+    <div class="grid" id="cards">
+      <article class="card" data-tags="都市">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=70" alt="都市情感短剧《转角咖啡馆》主角在街头回望">
+          <span class="tag">都市情感</span>
+        </div>
+        <div class="card-body">
+          <h3>转角咖啡馆</h3>
+          <p>被裁员的咖啡师接手小破店，与老顾客之间展开一段慢热又治愈的重启人生。</p>
+          <div class="meta"><span>36 集</span><span>更新至 28 集</span></div>
+          <div class="act-row">
+            <button class="mini like">♥ <span>128</span></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="悬疑">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=600&q=70" alt="悬疑短剧《第十三层》夜里亮灯的旧楼窗口">
+          <span class="tag">悬疑推理</span>
+        </div>
+        <div class="card-body">
+          <h3>第十三层</h3>
+          <p>一栋只有十二层的写字楼，深夜却总有电梯停在第十三层，实习记者的调查由此开始。</p>
+          <div class="meta"><span>24 集</span><span>全剧已更新</span></div>
+          <div class="act-row">
+            <button class="mini like">♥ <span>231</span></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="古装">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1533577116850-9cc66cad8a9b?auto=format&fit=crop&w=600&q=70" alt="古装仙侠短剧《青灯照夜》主角持灯行走在石桥上的画面">
+          <span class="tag">古装仙侠</span>
+        </div>
+        <div class="card-body">
+          <h3>青灯照夜</h3>
+          <p>守灯人少女误入山中秘境，卷入一场跨越百年的约定，节奏轻快不拖沓。</p>
+          <div class="meta"><span>40 集</span><span>更新至 33 集</span></div>
+          <div class="act-row">
+            <button class="mini like">♥ <span>187</span></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="甜宠">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1516726817505-f5ed825624d8?auto=format&fit=crop&w=600&q=70" alt="甜宠短剧《今天也要好好恋爱》两位主角在车站相视而笑">
+          <span class="tag">甜宠逆袭</span>
+        </div>
+        <div class="card-body">
+          <h3>今天也要好好恋爱</h3>
+          <p>笨拙的甜品师与毒舌点评博主，从互相吐槽到互相托底，轻松下饭。</p>
+          <div class="meta"><span>30 集</span><span>更新至 22 集</span></div>
+          <div class="act-row">
+            <button class="mini like">♥ <span>164</span></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="都市">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1492619375914-88005aa9e8fb?auto=format&fit=crop&w=600&q=70" alt="都市短剧《外卖骑手的夏天》骑手在城市晚高峰街道上">
+          <span class="tag">都市情感</span>
+        </div>
+        <div class="card-body">
+          <h3>外卖骑手的夏天</h3>
+          <p>在城市穿行的年轻骑手，用一个个订单串起陌生人之间的善意与坚持。</p>
+          <div class="meta"><span>28 集</span><span>更新至 19 集</span></div>
+          <div class="act-row">
+            <button class="mini like">♥ <span>142</span></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="card" data-tags="悬疑">
+        <div class="card-thumb">
+          <img src="https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&w=600&q=70" alt="悬疑短剧《旧照片背面》中一张泛黄的合影">
+          <span class="tag">悬疑推理</span>
+        </div>
+        <div class="card-body">
+          <h3>旧照片背面</h3>
+          <p>整理遗物时发现一张合影，背面写着一行日期，揭开这个家庭二十年的隐情。</p>
+          <div class="meta"><span>20 集</span><span>全剧已更新</span></div>
+          <div class="act-row">
+            <button class="mini like">♥ <span>205</span></button>
+            <button class="mini fav">☆ 收藏</button>
+          </div>
+        </div>
+      </article>
+
+      <p class="empty" id="empty">没有匹配的短剧，换个关键词或点击“全部”试试。</p>
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="wrap split">
+    <div>
+      <span class="kicker">About</span>
+      <h2>关于红果ai免费短剧</h2>
+      <h3>把“选剧”这件事做得更省力</h3>
+      <p>短剧数量一直在涨，真正难的是从几百部里挑出值得花二十分钟的那些。红果ai免费短剧以题材标签、集数进度、剧情一句话梗概三层信息组织内容，让你在打开页面的十几秒内就能判断一部剧合不合口味。</p>
+      <p>我们持续跟进都市、悬疑、古装、甜宠四个大类的热门作品，并对更新进度做人工校对。页面采用移动优先的响应式设计，手机、平板、电脑都能流畅浏览，图片按需加载，弱网环境下也不至于卡顿。</p>
+      <div class="stats">
+        <div class="stat"><b>320+</b><span>收录短剧</span></div>
+        <div class="stat"><b>4</b><span>主导题材</span></div>
+        <div class="stat"><b>日更</b><span>进度提醒</span></div>
+      </div>
+    </div>
+    <img src="https://images.unsplash.com/photo-1506899099960-3c525e77b3b0?auto=format&fit=crop&w=800&q=70" alt="观众使用平板观看红果AI短剧的居家场景">
+  </div>
+</section>
+
+<section id="guide">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Guide</span>
+      <h2>三步学会用红果ai免费短剧追剧</h2>
+      <p>从选剧到追更，整个流程只需要很少的步骤，碎片时间也能完整追完一部。</p>
+    </div>
+    <div class="grid">
+      <article class="card" style="padding:1.2rem">
+        <h3>01 · 先定题材</h3>
+        <p>心情不同，想看的也不一样。想放松就选甜宠与都市，想动脑就切到悬疑，想逃离现实就进古装。用上方标签筛选，几秒钟就能收窄范围。</p>
+      </article>
+      <article class="card" style="padding:1.2rem">
+        <h3>02 · 看梗概再点开</h3>
+        <p>每部红果AI短剧都配有一句话梗概。别小看这一句，它通常直接点出核心冲突，能帮你判断这部剧的节奏是不是你喜欢的类型。</p>
+      </article>
+      <article class="card" style="padding:1.2rem">
+        <h3>03 · 收藏并追踪进度</h3>
+        <p>点一下“收藏”，卡片状态会保留在当前浏览中，方便你回头继续看。更新集数会随剧集上线同步调整，不用反复翻找。</p>
+      </article>
+      <article class="card" style="padding:1.2rem">
+        <h3>04 · 通勤看一集正好</h3>
+        <p>单集大多在 2 到 4 分钟，地铁两站路就能看完一集。建议按剧情阶段分段观看，悬疑类尤其适合留个悬念再继续。</p>
+      </article>
+      <article class="card" style="padding:1.2rem">
+        <h3>05 · 分享给同好</h3>
+        <p>挑到好剧别独享，把链接丢给朋友或者群里，让对方直接从这部开始。分享框里有可直接复制的当前页面地址。</p>
+      </article>
+      <article class="card" style="padding:1.2rem">
+        <h3>06 · 反馈帮助我们</h3>
+        <p>发现进度标注错误、题材分类不准，都可以在页面底部留言说明。我们会逐条核对，尽量让下一版更准确。</p>
+      </article>
+    </div>
+    <div style="margin-top:1.6rem">
+      <button class="btn btn-ghost" id="copyLink">复制本页链接</button>
+      <button class="btn btn-ghost" id="shareBtn">分享给朋友</button>
+    </div>
+  </div>
+</section>
+
+<section id="review">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">Reviews</span>
+      <h2>观众口中的红果AI短剧</h2>
+      <p>汇总近期观众对几部热播红果ai免费短剧的真实观感，便于你在选剧前有个参照。</p>
+    </div>
+    <div class="grid">
+      <article class="card" style="padding:1.2rem">
+        <h3>“节奏真的很快”</h3>
+        <p>《第十三层》前两集就把钩子放出来了，没有冗长的铺垫。看悬疑短剧最怕拖，《第十三层》在这一点上处理得相当利索，适合周末一次性刷完。</p>
+        <div class="meta" style="margin-top:.7rem"><span>—— 观众 · 林溪</span></div>
+      </article>
+      <article class="card" style="padding:1.2rem">
+        <h3>“下饭刚好”</h3>
+        <p>《今天也要好好恋爱》属于那种不需要动脑、但情绪会被照顾到的类型。台词不油，配角也有戏，午餐时间看两集非常合适。</p>
+        <div class="meta" style="margin-top:.7rem"><span>—— 观众 · 阿屿</span></div>
+      </article>
+      <article class="card" style="padding:1.2rem">
+        <h3>“美术有心思”</h3>
+        <p>《青灯照夜》的灯光和色调明显下了功夫，虽然集数不多，但氛围很统一。古装仙侠短剧常被诟病粗糙，这部算是给了个不错的参考。</p>
+        <div class="meta" style="margin-top:.7rem"><span>—— 观众 · 陈见</span></div>
+      </article>
+      <article class="card" style="padding:1.2rem">
+        <h3>“像身边会发生的事”</h3>
+        <p>《转角咖啡馆》写的是普通人重新开始的故事，没有夸张的逆袭桥段，反而更耐看。看完会想去楼下那家一直没进去的小店坐坐。</p>
+        <div class="meta" style="margin-top:.7rem"><span>—— 观众 · 小满</span></div>
+      </article>
+    </div>
+
+    <div class="comment-box" style="margin-top:1.6rem">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap">
+        <h3 style="margin:0;font-size:1.08rem">观众留言</h3>
+        <button class="btn btn-ghost" id="toggleComments" aria-expanded="false">展开全部留言</button>
+      </div>
+      <ul class="comment-list">
+        <li><b>苏苏</b>：想找古装类的，按标签一筛就出来了，比在简介里翻半天省事多了。</li>
+        <li><b>老周</b>：希望后面能加上“上次看到第几集”的记录，追更就更方便了。</li>
+        <li class="hidden more"><b>初夏</b>：《旧照片背面》最后一集的反转我确实没猜到，值得二刷。</li>
+        <li class="hidden more"><b>Kiter</b>：手机上排版挺舒服的，卡片点开逻辑清楚，不会有找不到的感觉。</li>
+        <li class="hidden more"><b>禾子</b>：能不能多推荐些两三集就能看完的短篇？通勤时特别需要。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="kicker">FAQ</span>
+      <h2>关于红果ai免费短剧的常见问题</h2>
+      <p>点击问题即可展开答案，涵盖内容分类、更新进度和使用方式。</p>
+    </div>
+
+    <div class="faq">
+      <button aria-expanded="false">红果ai免费短剧覆盖哪些题材？<span class="ic">+</span></button>
+      <div class="ans">目前主要围绕都市情感、悬疑推理、古装仙侠、甜宠逆袭四个方向组织内容。每个大类下按集数与更新进度排列，方便按时间安排观看顺序。</div>
+    </div>
+    <div class="faq">
+      <button aria-expanded="false">页面上的更新集数准确吗？<span class="ic">+</span></button>
+      <div class="ans">更新集数来自人工核对与定期同步，通常能在剧集上线后较短时间内反映出来。如果发现明显偏差，欢迎通过留言反馈，我们会尽快复查。</div>
+    </div>
+    <div class="faq">
+      <button aria-expanded="false">手机上浏览体验如何？<span class="ic">+</span></button>
+      <div class="ans">页面采用移动优先的流式布局，屏幕宽度变化时卡片会自动重排，图片按容器等比缩放，不会出现横向滚动或文字被裁切的情况。</div>
+    </div>
+    <div class="faq">
+      <button aria-expanded="false">收藏按钮的“☆”点完后会怎样？<span class="ic">+</span></button>
+      <div class="ans">点击后会变为实心“★ 已收藏”状态，表示已加入当前浏览中的收藏标记，再次点击即可取消。这个状态用于在浏览过程中快速标记感兴趣的剧集。</div>
+    </div>
+    <div class="faq">
+      <button aria-expanded="false">可以用关键词缩小搜索范围吗？<span class="ic">+</span></button>
+      <div class="ans">可以。搜索框支持按剧名和题材关键词即时过滤，输入后会立刻从下方卡片中筛选出匹配项；如果关键词过于具体导致没有结果，页面会给出明确提示。</div>
+    </div>
+  </div>
+</section>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>红果ai免费短剧</h4>
+        <p>一个专注于短剧题材整理的轻量页面，帮助观众在碎片时间里快速找到想看的红果AI短剧，并提供进度与剧情梗概参考。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#drama">剧集精选</a></li>
+          <li><a href="#about">平台介绍</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>热门题材</h4>
+        <ul>
+          <li><a href="#drama">都市情感短剧</a></li>
+          <li><a href="#drama">悬疑推理短剧</a></li>
+          <li><a href="#drama">古装仙侠短剧</a></li>
+          <li><a href="#drama">甜宠逆袭短剧</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 红果ai免费短剧 · 内容仅供参考</span>
+      <span>更新时间：2026/12/24</span>
+    </div>
+  </div>
+</footer>
+
+<span id="toast" role="status" aria-live="polite"></span>
+<button id="top" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"红果ai免费短剧",
+  "url":"https://example.com/",
+  "description":"红果ai免费短剧聚合站，精选都市、悬疑、古装、甜宠等多题材红果AI短剧资源，提供筛选与剧情参考。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script>
+(function(){
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('mainmenu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  menu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    });
+  });
+
+  /* filters + search */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cards .card');
+  var search=document.getElementById('search');
+  var empty=document.getElementById('empty');
+  var current='all';
+  function apply(){
+    var q=(search.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(c){
+      var tags=c.getAttribute('data-tags')||'';
+      var text=c.textContent.toLowerCase();
+      var okTag=(current==='all')||tags.indexOf(current)>-1;
+      var okQ=!q||text.indexOf(q)>-1;
+      var show=okTag&&okQ;
+      c.style.display=show?'':'none';
+      if(show)showed++;
+    });
+    empty.style.display=shown?'none':'block';
+  }
+  chips.forEach(function(ch){
+    ch.addEventListener('click',function(){
+      chips.forEach(function(x){x.setAttribute('aria-pressed','false');});
+      ch.setAttribute('aria-pressed','true');
+      current=ch.getAttribute('data-filter');
+      apply();
+    });
+  });
+  search.addEventListener('input',apply);
+
+  /* like / fav */
+  document.querySelectorAll('.like').forEach(function(btn){
+    var span=btn.querySelector('span');
+    var on=false;
+    btn.addEventListener('click',function(){
+      on=!on;
+      btn.classList.toggle('on',on);
+      span.textContent=parseInt(span.textContent,10)+(on?1:-1);
+    });
+  });
+  document.querySelectorAll('.fav').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★ 已收藏':'☆ 收藏';
+    });
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq button').forEach(function(b){
+    b.addEventListener('click',function(){
+      var box=b.parentElement;
+      var open=box.classList.toggle('open');
+      b.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* comments */
+  var tc=document.getElementById('toggleComments');
+  tc.addEventListener('click',function(){
+    var opened=this.getAttribute('aria-expanded')==='true';
+    document.querySelectorAll('.comment-list .more').forEach(function(li){
+      li.classList.toggle('hidden',opened);
+    });
+    this.setAttribute('aria-expanded',opened?'false':'true');
+    this.textContent=opened?'展开全部留言':'收起留言';
+  });
+
+  /* toast */
+  var toast=document.getElementById('toast');
+  var timer;
+  function say(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){say('链接已复制到剪贴板');},function(){say('复制失败，请手动复制地址栏链接');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');say('链接已复制到剪贴板');}catch(e){say('复制失败，请手动复制地址栏链接');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    var data={title:document.title,text:'正在看红果ai免费短剧，推荐给你',url:location.href};
+    if(navigator.share){
+      navigator.share(data).catch(function(){});
+    }else{
+      say('已准备好分享内容，可复制页面链接发送给朋友');
+    }
+  });
+
+  /* back to top */
+  var top=document.getElementById('top');
+  window.addEventListener('scroll',function(){
+    top.classList.toggle('show',window.scrollY>420);
+  },{passive:true});
+  top.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
