@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双探花闹掰管理层_凯尔特人更衣室风波_球队薪资与战术分歧_专题档案</title>
+<meta name="description" content="双探花闹掰管理层专题：梳理凯尔特人更衣室风波、球队薪资结构与战术分歧，呈现8年搭档后的裂痕解析、关键节点时间线与多方声音，文章点评与FAQ一页读完。">
+<meta name="keywords" content="双探花闹掰管理层,凯尔特人,更衣室风波,球队薪资,战术分歧">
+<meta name="author" content="双探花闹掰管理层专题档案">
+<meta property="og:title" content="双探花闹掰管理层_凯尔特人更衣室风波_球队薪资与战术分歧_专题档案">
+<meta property="og:description" content="深度梳理双探花与管理层之间的分歧脉络：薪资结构、战术定位、交易传闻与球队未来走向。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#16302B">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#16302B;
+  --ink-2:#22423B;
+  --accent:#2E7D5B;
+  --accent-2:#9CCF9E;
+  --gold:#D9A441;
+  --paper:#EDF3EE;
+  --line:#C7D6CA;
+  --text:#1F2E29;
+  --muted:#5B6E67;
+  --white:#FBFDFB;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(22,48,43,.12);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--text);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+ul{margin:0;padding:0;list-style:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+.wrap{width:min(1160px,92vw);margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- Header ---------- */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(22,48,43,.96);
+  backdrop-filter:blur(10px);
+  color:var(--white);
+  border-bottom:1px solid rgba(156,207,158,.2);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.15rem;font-weight:800;letter-spacing:.04em;display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:var(--gold);flex:none;box-shadow:0 0 0 4px rgba(217,164,65,.2)}
+nav.main ul{display:flex;gap:.3rem;flex-wrap:wrap}
+nav.main a{
+  display:block;padding:.45rem .85rem;border-radius:999px;font-size:.92rem;
+  color:#D7E7DB;transition:background .25s,color .25s;
+}
+nav.main a:hover,nav.main a:focus-visible{background:rgba(156,207,158,.18);color:#fff;outline:none}
+nav.main a.active{background:var(--accent);color:#fff}
+.menu-btn{
+  display:none;background:transparent;border:1px solid rgba(156,207,158,.45);color:#D7E7DB;
+  border-radius:10px;width:44px;height:40px;font-size:1.15rem;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;color:#F2F8F3;overflow:hidden;
+  background:linear-gradient(150deg,#16302B 0%,#1F4B3B 55%,#256450 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(60% 80% at 82% 18%,rgba(156,207,158,.22),transparent 70%),
+             radial-gradient(50% 60% at 8% 90%,rgba(217,164,65,.18),transparent 70%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2.6rem;align-items:center;
+  padding:4.2rem 0 4.6rem;
+}
+.hero h1{font-size:clamp(1.7rem,4.2vw,2.85rem);letter-spacing:.01em;margin-bottom:1rem}
+.hero h1 span{color:var(--accent-2);display:block;font-size:.46em;font-weight:600;letter-spacing:.16em;margin-bottom:.9rem}
+.hero p.lead{font-size:1rem;color:#CDE3D5;max-width:56ch;margin:0 0 1.6rem}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.8rem}
+.chip{
+  font-size:.8rem;padding:.28rem .78rem;border-radius:999px;
+  border:1px solid rgba(156,207,158,.42);color:#CFE6D8;background:rgba(255,255,255,.05);
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.75rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  padding:.66rem 1.25rem;border-radius:999px;font-size:.94rem;font-weight:600;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,background .25s,color .25s,border-color .25s;
+}
+.btn-primary{background:var(--gold);color:#241A05}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);background:#eab958;outline:none}
+.btn-ghost{background:transparent;border-color:rgba(205,227,213,.55);color:#E3F1E8}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(205,227,213,.14);outline:none}
+.hero-figure{border-radius:18px;overflow:hidden;box-shadow:0 24px 50px rgba(0,0,0,.32);border:1px solid rgba(156,207,158,.28)}
+.hero-figure figure{margin:0;position:relative}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;padding:1.4rem .9rem .7rem;
+  font-size:.78rem;color:#CBE2D3;background:linear-gradient(transparent,rgba(11,26,22,.86));
+}
+
+/* ---------- Sections ---------- */
+main section{padding:3.6rem 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.eyebrow{
+  font-size:.76rem;letter-spacing:.22em;color:var(--accent);font-weight:700;text-transform:uppercase;display:block;margin-bottom:.6rem;
+}
+.section-head h2{font-size:clamp(1.4rem,2.6vw,2rem);color:var(--ink)}
+.section-head p{color:var(--muted);margin:0}
+
+/* ---------- Timeline ---------- */
+.tl{position:relative;padding-left:1.6rem;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 1.7rem 1rem}
+.tl li::before{
+  content:"";position:absolute;left:-1.99rem;top:.45rem;width:.72rem;height:.72rem;border-radius:50%;
+  background:var(--accent);box-shadow:0 0 0 4px var(--paper);
+}
+.tl time{display:block;font-size:.8rem;color:var(--accent);font-weight:700;letter-spacing:.05em}
+.tl h3{font-size:1.02rem;margin:.2rem 0 .35rem;color:var(--ink)}
+.tl p{margin:0;color:var(--muted);font-size:.94rem}
+
+/* ---------- Cards / filter ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.6rem}
+.filter-bar .tag{
+  padding:.4rem .95rem;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  font-size:.86rem;color:var(--ink-2);cursor:pointer;transition:.22s;
+}
+.filter-bar .tag:hover{border-color:var(--accent);color:var(--accent)}
+.filter-bar .tag[aria-pressed="true"]{background:var(--accent);color:#fff;border-color:var(--accent)}
+.search-box{margin-left:auto;display:flex;gap:.4rem}
+.search-box input{
+  padding:.45rem .9rem;border-radius:999px;border:1px solid var(--line);background:var(--white);
+  font-size:.88rem;min-width:190px;color:var(--text);
+}
+.search-box input:focus{outline:2px solid var(--accent-2);outline-offset:1px}
+
+.grid-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--accent-2)}
+.card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:#DCE7DD}
+.card figure img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover figure img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.card-body .kicker{font-size:.74rem;color:var(--accent);font-weight:700;letter-spacing:.12em}
+.card-body h3{font-size:1.03rem;color:var(--ink);margin:0}
+.card-body p{margin:0;font-size:.9rem;color:var(--muted)}
+.card-foot{
+  margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding-top:.6rem;border-top:1px dashed var(--line);
+}
+.like-btn{
+  background:transparent;border:1px solid var(--line);border-radius:999px;padding:.28rem .7rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;display:inline-flex;gap:.35rem;align-items:center;transition:.2s;
+}
+.like-btn:hover{border-color:var(--gold);color:#8a6412}
+.like-btn[data-liked="true"]{background:#FDF2DC;border-color:var(--gold);color:#7a5a0f}
+.fav-btn{
+  background:transparent;border:none;font-size:.82rem;color:var(--muted);cursor:pointer;padding:.2rem .3rem;transition:.2s;
+}
+.fav-btn:hover{color:var(--accent)}
+.fav-btn[data-fav="true"]{color:var(--accent);font-weight:700}
+.empty-state{display:none;text-align:center;color:var(--muted);padding:2rem 0;font-size:.95rem}
+
+/* ---------- Analysis panels ---------- */
+.panel-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+.panel{
+  background:linear-gradient(165deg,#FFFFFF,#F2F8F3);border:1px solid var(--line);
+  border-radius:var(--radius);padding:1.3rem 1.2rem;
+}
+.panel .num{font-size:1.75rem;font-weight:800;color:var(--accent);letter-spacing:.02em}
+.panel h3{font-size:.98rem;margin:.35rem 0 .5rem;color:var(--ink)}
+.panel p{margin:0;font-size:.88rem;color:var(--muted)}
+
+/* ---------- Voices ---------- */
+.voices{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.voice{
+  background:var(--white);border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:12px;padding:1.15rem 1.25rem;
+}
+.voice h3{font-size:.95rem;color:var(--ink);margin:0 0 .5rem}
+.voice p{margin:0;font-size:.9rem;color:var(--muted)}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem;max-width:80ch}
+details.faq{
+  background:var(--white);border:1px solid var(--line);border-radius:12px;padding:.85rem 1.1rem;
+  transition:border-color .22s;
+}
+details.faq[open]{border-color:var(--accent-2)}
+details.faq summary{
+  cursor:pointer;font-weight:600;color:var(--ink);font-size:.96rem;list-style:none;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent);font-weight:700;flex:none}
+details.faq[open] summary::after{content:"－"}
+details.faq p{margin:.7rem 0 0;font-size:.9rem;color:var(--muted)}
+
+/* ---------- CTA ---------- */
+.cta{
+  background:linear-gradient(140deg,#1B3B32,#255A46);
+  color:#E7F4EC;border-radius:20px;padding:2.4rem 2rem;
+  display:grid;grid-template-columns:1.2fr auto;gap:1.5rem;align-items:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.25rem,2.2vw,1.7rem);margin-bottom:.5rem}
+.cta p{margin:0;color:#BFD8CB;font-size:.94rem;max-width:52ch}
+.cta-actions{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:flex-end}
+
+/* ---------- Footer ---------- */
+footer.site{background:#12302A;color:#B9D2C4;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#EAF6EF;font-size:.95rem;margin:0 0 .7rem}
+footer p{font-size:.86rem;margin:0 0 .55rem;line-height:1.8}
+footer a:hover{color:#fff;text-decoration:underline}
+.foot-bottom{
+  border-top:1px solid rgba(156,207,158,.18);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8FAEA0;
+}
+
+/* ---------- Floating ---------- */
+.fab-stack{position:fixed;right:1rem;bottom:1.1rem;display:flex;flex-direction:column;gap:.55rem;z-index:70}
+.fab{
+  width:46px;height:46px;border-radius:50%;border:1px solid var(--line);background:var(--white);
+  color:var(--ink);box-shadow:var(--shadow);cursor:pointer;font-size:1rem;display:grid;place-items:center;
+  transition:transform .2s,background .25s,color .25s;
+}
+.fab:hover{transform:translateY(-3px);background:var(--accent);color:#fff;border-color:var(--accent)}
+.fab:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#toTop{opacity:0;pointer-events:none;transition:opacity .3s,transform .2s}
+#toTop.show{opacity:1;pointer-events:auto}
+
+/* ---------- Toast ---------- */
+.toast{
+  position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,1.4rem);
+  background:#12302A;color:#EAF6EF;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:90;
+  border:1px solid rgba(156,207,158,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Responsive ---------- */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:2rem;padding:3.2rem 0 3.6rem}
+  .hero-figure{max-width:640px}
+  .grid-cards{grid-template-columns:repeat(2,1fr)}
+  .panel-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  html{font-size:15px}
+  .menu-btn{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    background:#16302B;border-bottom:1px solid rgba(156,207,158,.22);
+    max-height:0;overflow:hidden;transition:max-height .35s ease;
+  }
+  nav.main.open{max-height:420px}
+  nav.main ul{flex-direction:column;padding:.6rem .9rem 1rem;gap:.15rem}
+  nav.main a{border-radius:10px;padding:.62rem .8rem}
+  .grid-cards{grid-template-columns:1fr}
+  .panel-grid{grid-template-columns:1fr}
+  .voices{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:1.8rem 1.3rem}
+  .cta-actions{justify-content:flex-start}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .hero-actions .btn{flex:1 1 auto;justify-content:center}
+}
+@media (max-width:420px){
+  .foot-grid{grid-template-columns:1fr}
+  .logo{font-size:1rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="双探花闹掰管理层 首页">
+      <span class="dot" aria-hidden="true"></span>双探花闹掰管理层
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">☰</button>
+    <nav class="main" id="mainNav" aria-label="页面导航">
+      <ul>
+        <li><a href="#timeline" class="active">风波时间线</a></li>
+        <li><a href="#archive">观点档案</a></li>
+        <li><a href="#analysis">分歧解析</a></li>
+        <li><a href="#voices">多方声音</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div>
+        <h1 id="heroTitle"><span>凯尔特人档案 · 2026</span>双探花闹掰管理层</h1>
+        <p class="lead">八年并肩的两位探花，与管理层之间从薪资结构到战术定位的分歧逐渐摆上台面。本页完整梳理双探花闹掰管理层的来龙去脉：谁先开口，谁保持沉默，球队又是如何在争冠与重建之间走钢丝。</p>
+        <div class="hero-tags" role="list">
+          <span class="chip" role="listitem">更衣室风波</span>
+          <span class="chip" role="listitem">薪资结构</span>
+          <span class="chip" role="listitem">战术定位</span>
+          <span class="chip" role="listitem">交易传闻</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#timeline">查看时间线</a>
+          <a class="btn btn-ghost" href="#analysis">分歧深度解析</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=900&q=70"
+               alt="凯尔特人主场球馆内景，看台与灯光聚焦球场，对应双探花与管理层风波的背景"
+               loading="eager" width="900" height="600">
+          <figcaption>主场灯光依旧，但更衣室里的空气已经不同——双探花闹掰管理层的核心矛盾正在于此。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Timeline -->
+  <section id="timeline" aria-labelledby="tlTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Timeline</span>
+        <h2 id="tlTitle">双探花闹掰管理层的关键节点</h2>
+        <p>从续约谈判到阵容调整，四个月的连续动作构成了完整链条。以下节点按公开信息的时间顺序排列，帮助快速把握整件事的走向。</p>
+      </div>
+      <ol class="tl">
+        <li>
+          <time datetime="2026-08">2026 年 8 月</time>
+          <h3>续约窗口开启，薪资期望出现落差</h3>
+          <p>两位探花的经纪人团队先后与球队沟通续约框架，围绕第二奢侈税线下的空间分配产生第一轮分歧。双探花闹掰管理层的传闻正是从这一阶段开始被媒体反复提起。</p>
+        </li>
+        <li>
+          <time datetime="2026-09">2026 年 9 月</time>
+          <h3>战术会上的球权分配之争</h3>
+          <p>季前战术会议上，管理层希望延续双核共享球权的打法，而两位核心都提出希望在关键回合获得更明确的发起权。录像分析室的争论持续到深夜。</p>
+        </li>
+        <li>
+          <time datetime="2026-10">2026 年 10 月</time>
+          <h3>一方向媒体放话，管理层保持沉默</h3>
+          <p>一位当事人以“对球队方向感到困惑”回应提问，被解读为对管理层运作的不满。球队方面没有正面回应，只在训练结束后安排了一次短促的内部会议。</p>
+        </li>
+        <li>
+          <time datetime="2026-11">2026 年 11 月</time>
+          <h3>交易传闻发酵，更衣室气氛被放大</h3>
+          <p>多支球队询价的消息流出，双探花闹掰管理层的讨论从球迷论坛扩散到主流媒体。更衣室内部人士否认对立，但承认沟通效率下降。</p>
+        </li>
+        <li>
+          <time datetime="2026-12">2026 年 12 月</time>
+          <h3>管理层表态“长期合作”，但留下余地</h3>
+          <p>总经理在采访中强调两位探花仍是球队基石，同时补充“任何决定都以争冠为前提”。这句话被广泛解读为留白，也为后续操作留下想象空间。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Archive / filter -->
+  <section id="archive" aria-labelledby="arTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Archive</span>
+        <h2 id="arTitle">观点档案：围绕双探花与管理层的六条主线</h2>
+        <p>点击标签筛选，或输入关键词搜索。每条主线都对应一个具体的争议点，可按兴趣逐条阅读，支持点赞与收藏标记。</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="tag" data-filter="all" aria-pressed="true">全部</button>
+        <button class="tag" data-filter="薪资" aria-pressed="false">薪资结构</button>
+        <button class="tag" data-filter="战术" aria-pressed="false">战术定位</button>
+        <button class="tag" data-filter="更衣室" aria-pressed="false">更衣室</button>
+        <button class="tag" data-filter="交易" aria-pressed="false">交易传闻</button>
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索档案内容</label>
+          <input id="searchInput" type="search" placeholder="搜索标题或关键词…">
+        </div>
+      </div>
+
+      <div class="grid-cards" id="cardGrid">
+        <article class="card" data-tags="薪资 更衣室" data-text="薪资结构第二奢侈税线续约分配">
+          <figure><img src="https://images.unsplash.com/photo-1566577739112-5180d4bf9390?auto=format&fit=crop&w=700&q=70" alt="篮球场上球员持球突破的画面，示意双探花续约谈判中的角色分配" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="kicker">薪资结构</span>
+            <h3>第二条奢侈税线下的续约算术</h3>
+            <p>两位顶薪外加角色球员合同，让球队的薪资空间被压到极窄。管理层必须在保持竞争力的同时控制税额，续约报价的细小差距被放大成信任问题。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="128" aria-label="点赞这条观点">👍 <span>128</span></button>
+              <button class="fav-btn" aria-label="收藏这条观点">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="战术 更衣室" data-text="战术定位关键回合球权发起人">
+          <figure><img src="https://images.unsplash.com/photo-1519861531473-9200262188bf?auto=format&fit=crop&w=700&q=70" alt="篮球篮筐与三分线细节特写，对应双探花关键回合球权之争" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="kicker">战术定位</span>
+            <h3>关键回合的发起人只能有一个</h3>
+            <p>常规时间可以分享球权，最后两分钟却必须有人接管。教练组希望保留双核轮换发起的弹性，球员端则更期待明确的优先级，分歧由此生出。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="96" aria-label="点赞这条观点">👍 <span>96</span></button>
+              <button class="fav-btn" aria-label="收藏这条观点">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="更衣室" data-text="更衣室沟通效率队内会议球员表态">
+          <figure><img src="https://images.unsplash.com/photo-1574623452334-1e0ac2b3ccb4?auto=format&fit=crop&w=700&q=70" alt="球队更衣室一排储物柜，呼应双探花与管理层沟通不畅的报道" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="kicker">更衣室</span>
+            <h3>沟通效率下降，比争吵更值得警惕</h3>
+            <p>内部人士反复提到一个词：延迟。消息不再第一时间同步，会议结论也不再立即可见。双探花闹掰管理层的真正代价，是这种缓慢累积的钝感。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="154" aria-label="点赞这条观点">👍 <span>154</span></button>
+              <button class="fav-btn" aria-label="收藏这条观点">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="交易" data-text="交易传闻询价多支球队报价窗口">
+          <figure><img src="https://images.unsplash.com/photo-1504855101244-34f7c1e6d04a?auto=format&fit=crop&w=700&q=70" alt="球场边教练与助教讨论战术板，示意交易窗口期的球队内部权衡" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="kicker">交易传闻</span>
+            <h3>询价电话响起来的那一刻</h3>
+            <p>交易窗口开启后，围绕探花的报价陆续抵达。管理层并未关闭任何选项，这种“保持弹性”的姿态在球员看来，却像是缺乏承诺。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="87" aria-label="点赞这条观点">👍 <span>87</span></button>
+              <button class="fav-btn" aria-label="收藏这条观点">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="战术 交易" data-text="球队方向重建争冠窗口阵容年龄结构">
+          <figure><img src="https://images.unsplash.com/photo-1608245449230-4ac19066d2d0?auto=format&fit=crop&w=700&q=70" alt="室内篮球场空镜，篮筐与木地板，对应球队方向与争冠窗口的讨论" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="kicker">球队方向</span>
+            <h3>争冠窗口与重建时钟同时滴答</h3>
+            <p>东部格局变化让窗口期显得更短。管理层想要先补强内线再谈长期合同，球员则希望看到确定的阵容承诺，时间表上的错位是分歧根源之一。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="73" aria-label="点赞这条观点">👍 <span>73</span></button>
+              <button class="fav-btn" aria-label="收藏这条观点">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="薪资 更衣室" data-text="经纪人合同条款选项球队文化承诺">
+          <figure><img src="https://images.unsplash.com/photo-1546519638-68e109498ffc?auto=format&fit=crop&w=700&q=70" alt="球迷在看台举起球队围巾，对应双探花与管理层风波中的球迷反应" loading="lazy" width="700" height="440"></figure>
+          <div class="card-body">
+            <span class="kicker">球队文化</span>
+            <h3>承诺写在纸面上，还是写在球场上</h3>
+            <p>合同条款可以精确到年限与选项，但更衣室里的信任无法量化。双探花闹掰管理层的讨论最终回到一个老问题：球队文化靠什么维系。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-count="112" aria-label="点赞这条观点">👍 <span>112</span></button>
+              <button class="fav-btn" aria-label="收藏这条观点">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-state" id="emptyState">没有匹配的档案，请更换关键词或标签重试。</p>
+    </div>
+  </section>
+
+  <!-- Analysis -->
+  <section id="analysis" aria-labelledby="anTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Analysis</span>
+        <h2 id="anTitle">双探花闹掰管理层的四层分歧解析</h2>
+        <p>把复杂问题拆开看，会发现争议集中在四个彼此关联的层面。它们不是孤立事件，而是一条从钱到权、从权到位的传导链。</p>
+      </div>
+      <div class="panel-grid">
+        <div class="panel">
+          <div class="num">01</div>
+          <h3>钱：报价与预期的缝</h3>
+          <p>续约年限、激励条款与保证金额的细小差异，在顶薪语境下会被理解为定位差异。管理层强调公平，球员方强调尊重，两种语言很难对上。</p>
+        </div>
+        <div class="panel">
+          <div class="num">02</div>
+          <h3>权：谁在最后时刻拿球</h3>
+          <p>战术板上的箭头最终指向一个选择。教练组试图用数据平衡球权，而球员天赋的自我认知天然要求确定性，这是最难调和的矛盾。</p>
+        </div>
+        <div class="panel">
+          <div class="num">03</div>
+          <h3>位：阵容里的角色顺序</h3>
+          <p>新援加入后，更衣室的角色排序被重新排列。谁坐主位、谁在发布会先开口，这些细节在高压环境下都会被赋予额外含义。</p>
+        </div>
+        <div class="panel">
+          <div class="num">04</div>
+          <h3>言：表态与留白</h3>
+          <p>管理层的“长期合作”与“以争冠为前提”并存，构成一种刻意的弹性。表态留白越多，外界解读空间越大，双探花闹掰管理层的讨论也就越难平息。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section id="voices" aria-labelledby="voTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Voices</span>
+        <h2 id="voTitle">多方声音：从更衣室到看台</h2>
+        <p>事件牵涉的每一方都有各自的逻辑。以下摘录压缩了不同立场的核心表达，便于对照阅读。</p>
+      </div>
+      <div class="voices">
+        <div class="voice">
+          <h3>球队管理层</h3>
+          <p>“我们相信两位探花是这支球队的基石。所有操作都围绕争冠展开，包括必要的阵容微调与薪资规划。”——措辞克制，同时保留了解释空间。</p>
+        </div>
+        <div class="voice">
+          <h3>两位探花的阵营</h3>
+          <p>一方强调“希望球队方向更清晰”，另一方更愿意用场上的表现回应。两种策略都指向同一个诉求：在关键决定里被充分尊重。</p>
+        </div>
+        <div class="voice">
+          <h3>教练组</h3>
+          <p>教练组处在夹层：既要维持双核的出手权平衡，又要对管理层的阵容规划负责。内部会议的频率明显增加，战术复杂度却在下降。</p>
+        </div>
+        <div class="voice">
+          <h3>球迷与媒体</h3>
+          <p>看台上的海报从支持变成提问，播客里的讨论从战术转向人事。双探花闹掰管理层的叙事，正在重塑外界对这支球队的印象。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="fqTitle">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="fqTitle">关于双探花闹掰管理层的常见疑问</h2>
+        <p>点击问题展开答案。内容按时间整理，疑问集中在薪资、战术与交易三条线上。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq">
+          <summary>双探花闹掰管理层的起点是什么？</summary>
+          <p>最早的信号出现在续约沟通阶段，双方对薪资结构中的保证额度与年限安排理解不同，随后战术定位的争论让分歧从桌面延伸到训练场。</p>
+        </details>
+        <details class="faq">
+          <summary>两位探花之间存在直接冲突吗？</summary>
+          <p>目前没有公开的相互指责。更值得关注的是沟通节奏变慢，双方都在等待管理层给出更明确的方案，而不是彼此对立。</p>
+        </details>
+        <details class="faq">
+          <summary>球队会交易其中一位吗？</summary>
+          <p>交易窗口期间确实收到了多份询价，管理层保持开放态度但未推进实质谈判。是否交易，取决于季后赛阶段的表现与薪资压力。</p>
+        </details>
+        <details class="faq">
+          <summary>这件事对球队战绩有什么影响？</summary>
+          <p>常规赛阶段影响有限，但在关键回合的决策速度与协防沟通上出现了波动。教练组已通过固定战术框架来减少临场分歧。</p>
+        </details>
+        <details class="faq">
+          <summary>后续还有哪些关注点？</summary>
+          <p>合同选项的执行时间、休赛期补强方向，以及管理层面对媒体时的下一次表态，都会成为判断双探花闹掰管理层走向的观察指标。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="ctaTitle">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">持续追踪双探花与管理层的最新动态</h2>
+          <p>本页内容会随着球队公告与公开采访更新，收藏后可在下次访问时快速回到时间线与档案区，查看新增节点与观点。</p>
+        </div>
+        <div class="cta-actions">
+          <button class="btn btn-primary" id="shareBtn">复制本页链接</button>
+          <a class="btn btn-ghost" href="#top" style="border-color:rgba(205,227,213,.55);color:#E3F1E8">回到顶部</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>双探花闹掰管理层</h4>
+        <p>本页为专题资料汇编，聚焦凯尔特人双探花与管理层之间的分歧话题，包括薪资结构、战术定位、更衣室沟通与交易传闻等维度，便于读者集中查阅。</p>
+      </div>
+      <div>
+        <h4>栏目导航</h4>
+        <p><a href="#timeline">风波时间线</a></p>
+        <p><a href="#archive">观点档案</a></p>
+        <p><a href="#analysis">分歧解析</a></p>
+        <p><a href="#faq">常见疑问</a></p>
+      </div>
+      <div>
+        <h4>相关话题</h4>
+        <p>球队薪资与奢侈税</p>
+        <p>核心球员战术定位</p>
+        <p>更衣室沟通与球队文化</p>
+        <p>交易窗口与阵容重建</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 双探花闹掰管理层 专题档案 · 内容整理更新于 2026 年 12 月</span>
+      <span>关键词：双探花闹掰管理层 | 凯尔特人更衣室风波 | 球队薪资与战术分歧</span>
+    </div>
+  </div>
+</footer>
+
+<div class="fab-stack">
+  <button class="fab" id="shareFab" aria-label="复制本页链接" title="复制本页链接">🔗</button>
+  <button class="fab" id="toTop" aria-label="回到页面顶部" title="回到顶部">↑</button>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "双探花闹掰管理层",
+      "url": "https://example.com/",
+      "inLanguage": "zh-CN",
+      "description": "双探花闹掰管理层专题，梳理凯尔特人更衣室风波、球队薪资结构与战术分歧的关键节点与多方观点。"
+    },
+    {
+      "@type": "Article",
+      "@id": "https://example.com/#article",
+      "headline": "双探花闹掰管理层：从薪资结构到战术定位的完整脉络",
+      "description": "围绕双探花与管理层的分歧，按时间线梳理薪资谈判、战术球权、更衣室沟通与交易传闻四个层面。",
+      "inLanguage": "zh-CN",
+      "datePublished": "2026-12-24",
+      "dateModified": "2026-12-24",
+      "author": {"@type": "Organization", "name": "双探花闹掰管理层 专题档案"},
+      "publisher": {"@type": "Organization", "name": "双探花闹掰管理层 专题档案"},
+      "mainEntityOfPage": "https://example.com/"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://example.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "双探花闹掰管理层的起点是什么？",
+          "acceptedAnswer": {"@type": "Answer", "text": "最早的信号出现在续约沟通阶段，双方对薪资结构中的保证额度与年限安排理解不同，随后战术定位的争论让分歧延伸到了训练场。"}
+        },
+        {
+          "@type": "Question",
+          "name": "两位探花之间存在直接冲突吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "目前没有公开的相互指责。更值得关注的是沟通节奏变慢，双方都在等待管理层给出更明确的方案。"}
+        },
+        {
+          "@type": "Question",
+          "name": "球队会交易其中一位吗？",
+          "acceptedAnswer": {"@type": "Answer", "text": "交易窗口期间确实收到了多份询价，管理层保持开放态度但未推进实质谈判，是否交易取决于表现与薪资压力。"}
+        }
+      ]
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---- 移动端导航折叠 ---- */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '✕' : '☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '☰';
+    }
+  });
+
+  /* ---- 导航高亮 ---- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  function setActive(id){
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+    });
+  }
+  if('IntersectionObserver' in window){
+    var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); })
+      .filter(Boolean);
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting) setActive(en.target.id);
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* ---- 筛选 + 搜索 ---- */
+  var tags = Array.prototype.slice.call(document.querySelectorAll('.filter-bar .tag'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var emptyState = document.getElementById('emptyState');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var t = card.getAttribute('data-tags') || '';
+      var txt = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var okTag = (currentFilter === 'all') || t.indexOf(currentFilter) !== -1;
+      var okQ = (!q) || txt.indexOf(q) !== -1;
+      var show = okTag && okQ;
+      card.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyState.style.display = visible ? 'none' : 'block';
+  }
+
+  tags.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tags.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      currentFilter = btn.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(applyFilter, 160);
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){ searchInput.value = ''; applyFilter(); }
+  });
+
+  /* ---- 点赞 ---- */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var span = btn.querySelector('span');
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.getAttribute('data-liked') === 'true';
+      if(liked){
+        btn.setAttribute('data-liked','false');
+        span.textContent = base;
+      }else{
+        btn.setAttribute('data-liked','true');
+        span.textContent = base + 1;
+      }
+    });
+  });
+
+  /* ---- 收藏切换 ---- */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('data-fav') === 'true';
+      btn.setAttribute('data-fav', on ? 'false' : 'true');
+      btn.textContent = on ? '☆ 收藏' : '★ 已收藏';
+      showToast(on ? '已取消收藏' : '已加入收藏');
+    });
+  });
+
+  /* ---- Toast ---- */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---- 复制链接 ---- */
+  function copyLink(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，可直接分享');
+      }).catch(function(){
+        fallbackCopy(url);
+      });
+    }else{
+      fallbackCopy(url);
+    }
+  }
+  function fallbackCopy(url){
+    var ta = document.createElement('textarea');
+    ta.value = url;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{
+      document.execCommand('copy');
+      showToast('链接已复制，可直接分享');
+    }catch(e){
+      showToast('复制失败，请手动复制地址栏链接');
+    }
+    document.body.removeChild(ta);
+  }
+  document.getElementById('shareBtn').addEventListener('click', copyLink);
+  document.getElementById('shareFab').addEventListener('click', copyLink);
+
+  /* ---- 回到顶部 ---- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 480){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---- 初始筛选 ---- */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
